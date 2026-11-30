@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+tests/
+training/
+go_data/
+regenerated_csv/
+*.pt
+*.pth
+*.npz
+*.npy
+weights.zip

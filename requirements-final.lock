@@ -1,0 +1,14 @@
+torch==2.7.1+cu128
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.9.0
+xgboost==3.4.1
+numba==0.68.0
+pytorch-metric-learning==2.9.0
+sgfmill==1.1.1
+matplotlib==3.10.9
+tqdm==4.67.3
+requests==2.33.1
+joblib==1.5.3
+threadpoolctl==3.6.0
