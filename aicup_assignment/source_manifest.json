@@ -1,0 +1,11 @@
+{
+  "upstream_url": "https://github.com/AILAB-NDHU/AICup-2026-Tutorial",
+  "upstream_commit": "359e06fcaf811f9e87179f12f71425dd18dbabd1",
+  "sha256": {
+    "network.py": "3b5026a7ee741ed92f874487b60e216fa695eb53dc4e1fa1049ffc7ae056705d",
+    "utils.py": "438bdd275825723196f38ae427ef6aeeb8d7d3df6f4effd8987bf25f4478339a",
+    "rank-prediction.ipynb": "9d96f091222414443a0ed26925de08cbbfa4a94613d47e1eacd4b724d1f58052",
+    "player-identification.ipynb": "6c995ebf539626d687cb0df6d19f15f4dfc8dffe8b3f919cad91ffd3551ac940"
+  },
+  "training_archive_sha256": "959ebc602b9638d665cb063a6269e0d5aef73956b77913e725763eb335ced94b"
+}
